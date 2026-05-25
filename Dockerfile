@@ -7,4 +7,4 @@ RUN pip install --no-cache-dir .
 
 COPY bot/ bot/
 
-CMD ["python", "-m", "bot.main"]
+CMD ["uvicorn", "bot.main:app", "--host", "0.0.0.0", "--port", "8080"]
